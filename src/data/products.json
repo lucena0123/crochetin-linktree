@@ -5,7 +5,7 @@
             "slug": "bag-mari",
             "name": "Bag Mari",
             "description": "Bolsa de crochê moderno em fio náutico premium, com design sofisticado e detalhes em metal dourado ou prateado. A alça de ombro em crochê é removível, e o tamanho é o certo para o essencial: celular, chaves e documentos.",
-            "price": 349.99,
+            "price": 399.99,
             "lessonUrl": "https://pay.hotmart.com/R102977095X",
             "category": "bolsa-fashionista",
             "images": [
@@ -197,7 +197,7 @@
             "slug": "bag-cherry",
             "name": "Bag Cherry",
             "description": "Bolsa clássica de textura uniforme e alça de mão. Design atemporal e versátil para o dia a dia.",
-            "price": 349.99,
+            "price": 399.99,
             "category": "bolsa-classica",
             "images": [
                 "bag-cherry-nude.jpg",
@@ -380,7 +380,7 @@
             "slug": "bag-paete",
             "name": "Bag Paetê",
             "description": "Clutch coberta de paetês, de crochê moderno em fio náutico premium, com detalhes em metal dourado ou prata e alça de corrente regulável e removível. Cabe o essencial: celular, chaves e documentos.",
-            "price": 179.99,
+            "price": 199.99,
             "category": "clutch",
             "material": "Fio Náutico Premium com paetês",
             "colors": [
